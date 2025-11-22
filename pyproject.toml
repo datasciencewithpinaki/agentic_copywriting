@@ -1,0 +1,15 @@
+[project]
+name = "agentic-copywriting"
+version = "0.1.0"
+description = "My agentic copywriting package"
+authors = [
+    { name = "Pinaki Ranjan Brahma", email = "pinaki.brahma@gmail.com" },
+]
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "langchain",
+    "langchain-ollama",
+    "pydantic",
+    "langgraph",
+]
